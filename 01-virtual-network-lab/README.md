@@ -1,4 +1,4 @@
- # Virtual Network Lab
+# Virtual Network Lab
  ## Objective
  Build a small virtual network to practice networking fundamentals and Linux administration.
  ## Lab Environment
