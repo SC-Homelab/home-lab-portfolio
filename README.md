@@ -1,2 +1,2 @@
 # home-lab-portfolio
-Documenting my projects
+This repository documents my hands-on learning and development in IT, Networking, System Administration, and Cybersecurity. The goal of this home lab is to develop practical skills through building, configuring, troubleshooting, and documenting real-world IT environments using virtualization and industry tools. Each of these projects will have project objectives, lab environment and tools, configuration steps, screenshots and demonstrations, troubleshooting and solutions, and lessons learned. This portfolio represents my ongoing development of practical IT skills and technical experience.  
